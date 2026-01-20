@@ -1,4 +1,4 @@
-Welcome to the VidalsBot wiki!
+Welcome to this wiki!
 
 
 # Hola
